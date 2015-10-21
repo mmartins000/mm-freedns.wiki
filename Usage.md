@@ -1,5 +1,3 @@
-## Usage
-
     ./mm-freedns.sh (options)
 
 Options: 
